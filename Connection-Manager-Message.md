@@ -1,0 +1,2 @@
+# Пайплан ConnectionManager 
+
